@@ -9,6 +9,7 @@
         * [Advanced - Linux](Advanced-Installation-for-Linux)
         * [Advanced - MacOS](Advanced-Installation-for-MacOS)
         * [Advanced - Android](Advanced-Installation-for-Android)
+        * [Advanced - Google TV](Advanced-Installation-for-Google-TV)
         * [Advanced - Docker](Advanced-Installation-for-Docker)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Troubleshooting](Troubleshooting)
