@@ -32,6 +32,6 @@ Or b. Using **restarter.sh** for automatic restart:
 `sed -i 's/\r$//' restarter.sh` and rerun the program.
 9. Go to status bar notifications, find Termux, press “**_Acquire wakelock_**”, which lets Termux run always so the program doesn’t get killed in the background.
 
-Guide written by _candsad#0337, Pengarrow#8873_ tested on Termux 0.118.0 with Android 11 and 13.
+Guide written by _candsad#0337_ and _Pengarrow#8873_ tested on Termux 0.118.0 with Android 11 and 13.
 
 Thanks to _Matador#2997_ for providing the restarter.sh method.
